@@ -1,0 +1,30 @@
+2025-08-21T12:37:30+02:00:  Info: NWNX4 v1.3.1 (Dec 18 2023 23:17:27)
+2025-08-21T12:37:30+02:00:  Info: (c) 2008 by Ingmar Stieger (Papillon)
+2025-08-21T12:37:30+02:00:  Info: Contribute to the project at https://github.com/nwn2dev/nwnx4 !
+2025-08-21T12:37:30+02:00:  Info: NWNX4 user directory: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4
+2025-08-21T12:37:30+02:00:  Info: NWNX4 install directory: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4
+2025-08-21T12:37:30+02:00:  Info: NWNX4 Config: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4\nwnx.ini
+2025-08-21T12:37:30+02:00:  Info: Loading plugins...
+2025-08-21T12:37:30+02:00:  WARN: No 'plugin_list' found in nwnx.ini. All plugins in the nwnx4 directory will be loaded. This behavior is not recommended !
+2025-08-21T12:37:30+02:00:  Info: General protection fault error dialog disabled.
+2025-08-21T12:37:30+02:00:  Info: NWNX4 activated.
+2025-08-21T12:39:09+02:00:  Info: NWNX4 v1.3.1 (Dec 18 2023 23:17:27)
+2025-08-21T12:39:09+02:00:  Info: (c) 2008 by Ingmar Stieger (Papillon)
+2025-08-21T12:39:09+02:00:  Info: Contribute to the project at https://github.com/nwn2dev/nwnx4 !
+2025-08-21T12:39:09+02:00:  Info: NWNX4 user directory: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4
+2025-08-21T12:39:09+02:00:  Info: NWNX4 install directory: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4
+2025-08-21T12:39:09+02:00:  Info: NWNX4 Config: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4\nwnx.ini
+2025-08-21T12:39:09+02:00:  Info: Loading plugins...
+2025-08-21T12:39:09+02:00:  WARN: No 'plugin_list' found in nwnx.ini. All plugins in the nwnx4 directory will be loaded. This behavior is not recommended !
+2025-08-21T12:39:09+02:00:  Info: General protection fault error dialog disabled.
+2025-08-21T12:39:09+02:00:  Info: NWNX4 activated.
+2025-08-21T12:40:02+02:00:  Info: NWNX4 v1.3.1 (Dec 18 2023 23:17:27)
+2025-08-21T12:40:02+02:00:  Info: (c) 2008 by Ingmar Stieger (Papillon)
+2025-08-21T12:40:02+02:00:  Info: Contribute to the project at https://github.com/nwn2dev/nwnx4 !
+2025-08-21T12:40:02+02:00:  Info: NWNX4 user directory: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4
+2025-08-21T12:40:02+02:00:  Info: NWNX4 install directory: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4
+2025-08-21T12:40:02+02:00:  Info: NWNX4 Config: C:\Users\Utilisateur\Desktop\Nwn2 Global\Serveur NWNX4 EE\nwnx4\nwnx.ini
+2025-08-21T12:40:02+02:00:  Info: Loading plugins...
+2025-08-21T12:40:02+02:00:  WARN: No 'plugin_list' found in nwnx.ini. All plugins in the nwnx4 directory will be loaded. This behavior is not recommended !
+2025-08-21T12:40:02+02:00:  Info: General protection fault error dialog disabled.
+2025-08-21T12:40:02+02:00:  Info: NWNX4 activated.
